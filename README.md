@@ -22,6 +22,13 @@
 
 **CIRCUIT DIAGRAM:**
 
+<img width="1080" height="1125" alt="image" src="https://github.com/user-attachments/assets/f8d2a5a1-3bc8-49ea-99ea-81a1b75f1d94" />
+
+<img width="863" height="1280" alt="image" src="https://github.com/user-attachments/assets/ef9aaec1-d8de-4741-91cb-2ce9695d05d7" />
+
+<img width="841" height="1280" alt="image" src="https://github.com/user-attachments/assets/0fadafec-2e61-4765-be25-a38a0362dc0a" />
+
+
 **PROCEDURE:** 
 
 1.	Give connections as per the circuit diagram.
@@ -38,11 +45,14 @@
 
    **RESULT:**
 
-Thus, the Mesh analysis is verified practically and theoretically. The resultant currents for 	/	V supply are:
+   <img width="1080" height="848" alt="image" src="https://github.com/user-attachments/assets/b62d5664-dc47-45d3-ae62-e8d63ccdbac9" />
 
-a)	The current across 330Ω resistor is	A.
 
-b)	The current across 560Ω resistor is	A.
+Thus, the Mesh analysis is verified practically and theoretically. The resultant currents for 3/5 V supply are:
 
-c)	The current across 470Ω resistor is	A.
+a)	The current across 330Ω resistor is	1.22 mA.
+
+b)	The current across 560Ω resistor is	-4.29 mA.
+
+c)	The current across 470Ω resistor is	5.51 mA.
 
